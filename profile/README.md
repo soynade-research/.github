@@ -1,6 +1,6 @@
 
 # Who We Are
-**Soynade Research** is an AI startup dedicated to democratizing technology for West African languages. We build open-source AI tools specifically designed for oral languages and offline environments. 
+[**Soynade Research**](https://soynade.ai/charter) is an AI startup dedicated to democratizing technology for West African languages. We build open-source AI tools specifically designed for oral languages and offline environments. 
 Our name, **"Soynade"**, is a verb in the Fula language meaning "to see far" or "to look further”.
 
 In many areas, especially in West Africa, the moon is not just a celestial body; it is the original navigator revealing paths in darkness and guiding travelers safely when the sun is down. Soynade embodies this ancient wisdom.
