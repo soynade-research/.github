@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/orgs/soynade-research/discussions
+    about: Ask questions, share what you build, and discuss ideas with the team.
+  - name: API and platform documentation
+    url: https://developers.soynade.ai/docs
+    about: Questions about the Soynade API are often answered here.
+  - name: Security issues
+    url: https://github.com/soynade-research/.github/blob/main/SECURITY.md
+    about: Please report security issues privately (see our security policy) instead of opening a public issue.

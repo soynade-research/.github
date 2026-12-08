@@ -1,0 +1,53 @@
+name: Bug report
+description: Something in a Soynade Research repository does not work as documented.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem. Please search existing issues first.
+        For questions or ideas, use Discussions instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The exact command, script or code you ran, and the input (or a small sample of it).
+      placeholder: |
+        1. Run `...`
+        2. With input `...`
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error output
+      description: Paste the full traceback or log. It is formatted as code automatically.
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Release, tag or commit hash you are using.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, GPU and CUDA version if relevant, and the model or dataset name.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: I removed any tokens, keys or private data from this report.
+          required: true
